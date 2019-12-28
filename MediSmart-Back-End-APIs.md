@@ -13,7 +13,7 @@
     "specialNote":"Nothing"
 }`
 * Sample Output : Empty,  **Status Code** : `**SUCCESS 200**`
-* Error Scenario : * `{
+* Error Scenario :  `{
     "status": "ALREADY_REPORTED",
     "timestamp": "2019-12-28T13:53:51.703",
     "message": "Patient Already Exist",
