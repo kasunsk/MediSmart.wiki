@@ -12,7 +12,14 @@
     "allergy":0,
     "specialNote":"Nothing"
 }`
-* Sample Output : void
+* Sample Output : Empty,  **Status Code** : `**SUCCESS 200**`
+* Error Scenario : * `{
+    "status": "ALREADY_REPORTED",
+    "timestamp": "2019-12-28T13:53:51.703",
+    "message": "Patient Already Exist",
+    "debugMessage": null,
+    "subErrors": null
+}` , **Status Code** : `**SUCCESS 208**`
 
 ### View All Patients
 * API : `http://localhost:8282/patient` `POST`
